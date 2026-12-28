@@ -1,41 +1,89 @@
-doc "Awesome Name" {
+doc "Awesome NFT Development" {
   badges [
     custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of tools, frameworks, standards, tutorials, and platforms for developing NFTs (Non-Fungible Tokens).
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | NFTs have transformed how we think about ownership, digital assets, and creator economies. This list is for developers, artists, and builders creating on the blockchain.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Standards & Protocols" {
+    | - [ERC-721](https://eips.ethereum.org/EIPS/eip-721) – The original NFT standard defining non-fungible tokens on Ethereum.
+    | - [ERC-1155](https://eips.ethereum.org/EIPS/eip-1155) – Multi-token standard combining fungible and non-fungible tokens.
+    | - [Metaplex](https://docs.metaplex.com/) – NFT standard and protocol for Solana.
+    | - [RMRK](https://rmrk.app/) – Advanced NFT protocol built on Kusama/Polkadot.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Smart Contract Frameworks" {
+    | - [OpenZeppelin Contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) – Secure, community-vetted smart contracts including ERC-721 and ERC-1155.
+    | - [Thirdweb](https://thirdweb.com/) – Prebuilt contracts and SDKs for NFT apps across EVM chains.
+    | - [Solmate](https://github.com/transmissions11/solmate) – Lightweight, gas-optimized smart contracts for Ethereum.
+    | - [Metaplex Candy Machine](https://docs.metaplex.com/developer-tools/candy-machine/) – NFT minting program on Solana.
+  }
+
+  section "NFT Development Platforms" {
+    | - [Zora](https://zora.co/) – NFT protocol and marketplace with composable, permissionless tools.
+    | - [Rarible Protocol](https://docs.rarible.org/) – Open protocol for NFT marketplaces and minting.
+    | - [Manifold](https://www.manifold.xyz/) – Smart contract platform for NFT creators.
+    | - [Foundation Creator Tools](https://docs.foundation.app/) – Infrastructure for NFT minting and auctions.
+  }
+
+  section "Tools & SDKs" {
+    | - [Alchemy NFT API](https://docs.alchemy.com/reference/nft-api-quickstart) – Access metadata, ownership, and transfers of NFTs.
+    | - [Moralis](https://moralis.io/) – NFT APIs and SDKs for Ethereum, Polygon, Solana, and more.
+    | - [NFT.Storage](https://nft.storage/) – Decentralized storage for NFT metadata and assets via IPFS.
+    | - [Pinata](https://www.pinata.cloud/) – Media and metadata storage service powered by IPFS.
+  }
+
+  section "Testing & Debugging" {
+    | - [Hardhat](https://hardhat.org/) – Ethereum development environment for testing, compiling, and debugging.
+    | - [Foundry](https://book.getfoundry.sh/) – Fast, modular smart contract toolkit for Ethereum developers.
+    | - [Truffle Suite](https://trufflesuite.com/) – Smart contract development framework for Ethereum.
+    | - [Ganache](https://trufflesuite.com/ganache/) – Personal blockchain for testing Ethereum contracts.
+  }
+
+  section "Storage & Metadata" {
+    | - [IPFS](https://ipfs.tech/) – Distributed storage protocol for NFT content.
+    | - [Arweave](https://www.arweave.org/) – Permanent decentralized data storage.
+    | - [Web3.Storage](https://web3.storage/) – Simple storage service using IPFS/Filecoin.
+    | - [JSON Schema](https://json-schema.org/) – Best practices for structuring NFT metadata.
+  }
+
+  section "Marketplaces & APIs" {
+    | - [OpenSea Developer Docs](https://docs.opensea.io/) – APIs, SDKs, and guidelines for OpenSea integration.
+    | - [LooksRare API](https://docs.looksrare.org/) – API access for the LooksRare NFT marketplace.
+    | - [Magic Eden](https://magiceden.io/) – Leading Solana and Bitcoin NFT marketplace with launchpad support.
+    | - [Reservoir](https://docs.reservoir.tools/) – Open-source NFT liquidity aggregator and APIs.
+  }
+
+  section "Tutorials & Courses" {
+    | - [NFT School](https://nftschool.dev/) – Developer-focused tutorials for building with NFTs.
+    | - [Alchemy NFT Quickstart](https://docs.alchemy.com/docs/nft-api-quickstart) – Get started with NFT development using Alchemy.
+    | - [Buildspace NFT Projects](https://buildspace.so/) – Hands-on Web3 and NFT development courses.
+    | - [freeCodeCamp NFT Tutorial](https://www.freecodecamp.org/news/create-an-nft-using-erc721/) – Step-by-step guide to mint an NFT.
+  }
+
+  section "Communities & Resources" {
+    | - [NFT Devs Twitter](https://twitter.com/search?q=nft%20dev&src=typed_query) – Real-time community of builders and creators.
+    | - [r/NFTDev](https://www.reddit.com/r/NFTDev/) – Reddit community for NFT developers.
+    | - [Web3 University](https://www.web3.university/) – Free developer resources for building NFTs and dApps.
+    | - [Buildspace Discord](https://buildspace.so/discord) – Active community for learning Web3 development.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Web3 Development](https://github.com/awelist/awesome-web3-development)** – Tools and frameworks for building dApps and decentralized services.
+    | - **[Awesome Ethereum](https://github.com/awelist/awesome-ethereum)** – Comprehensive list of resources for Ethereum development.
+    | - **[Awesome Blockchain Protocols](https://github.com/awelist/awesome-blockchain-protocols)** – Blockchain infrastructure, protocols, and layers.
+    | - **[Awesome Smart Contracts](https://github.com/awelist/awesome-smart-contracts)** – Libraries and tools for smart contract development.
+    | - **[Awesome AI Art](https://github.com/awelist/awesome-ai-art)** – Tools and platforms for generating and minting NFT art.
   }
 
   section "Contribute" {
@@ -46,16 +94,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
