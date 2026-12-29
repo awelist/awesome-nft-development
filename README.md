@@ -1,28 +1,27 @@
-# Awesome NFT Development [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
+# Awesome NFT Development
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Standards & Protocols](#standards-protocols)
+- [Smart Contract Frameworks](#smart-contract-frameworks)
+- [NFT Development Platforms](#nft-development-platforms)
+- [Tools & SDKs](#tools-sdks)
+- [Testing & Debugging](#testing-debugging)
+- [Storage & Metadata](#storage-metadata)
+- [Marketplaces & APIs](#marketplaces-apis)
+- [Tutorials & Courses](#tutorials-courses)
+- [Communities & Resources](#communities-resources)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of tools, frameworks, standards, tutorials, and platforms for developing NFTs (Non-Fungible Tokens).
 
 NFTs have transformed how we think about ownership, digital assets, and creator economies. This list is for developers, artists, and builders creating on the blockchain.
-
-## Contents
-
-- [Standards & Protocols](#standards--protocols)
-- [Smart Contract Frameworks](#smart-contract-frameworks)
-- [NFT Development Platforms](#nft-development-platforms)
-- [Tools & SDKs](#tools--sdks)
-- [Testing & Debugging](#testing--debugging)
-- [Storage & Metadata](#storage--metadata)
-- [Marketplaces & APIs](#marketplaces--apis)
-- [Tutorials & Courses](#tutorials--courses)
-- [Communities & Resources](#communities--resources)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Standards & Protocols
 
@@ -94,7 +93,7 @@ NFTs have transformed how we think about ownership, digital assets, and creator 
 - **[Awesome Blockchain Protocols](https://github.com/awelist/awesome-blockchain-protocols)** – Blockchain infrastructure, protocols, and layers.
 - **[Awesome Smart Contracts](https://github.com/awelist/awesome-smart-contracts)** – Libraries and tools for smart contract development.
 - **[Awesome AI Art](https://github.com/awelist/awesome-ai-art)** – Tools and platforms for generating and minting NFT art.
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
